@@ -333,7 +333,7 @@ function ArbaBeshora() {
                             </h2>
                             <h4>זמן שנותר {timeLeft} שניות</h4>
                             {isComputerThinking && <p>המחשב חושב...</p>}
-                            {isFull() && <h2>is draw</h2>}
+                            {isFull() && <h2>תיקו אין מנצח אחד תנסו שוב </h2>}
                         </>
                     ) : (
                         <>
